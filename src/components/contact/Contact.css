@@ -1,0 +1,12 @@
+#contactSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0 2rem 5rem 2rem;
+}
+
+#contactSection p {
+  font-size: 1rem;
+  margin-top: 3rem;
+}

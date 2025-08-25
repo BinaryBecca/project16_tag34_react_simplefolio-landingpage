@@ -1,0 +1,21 @@
+#headerSection nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  margin: 1.5rem 2rem;
+}
+
+#headerSection nav div:last-of-type {
+  display: flex;
+  gap: 2rem;
+}
+
+#headerSection nav div:first-of-type {
+  font-size: 1.5rem;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color3);
+}

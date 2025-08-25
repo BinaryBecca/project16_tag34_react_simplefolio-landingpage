@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --color1: #23283e;
+  --color2: #2a2f4c;
+  --color3: #bdbddd;
+  --color4: #cdcdff;
+  --color5: #90a0d9;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("./assets/fonts/Poppins.ttf");
+}
+
+body {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 100%;
+  background-color: var(--color1);
+  color: var(--color3);
+}
+
+main {
+  margin: 2rem;
+}

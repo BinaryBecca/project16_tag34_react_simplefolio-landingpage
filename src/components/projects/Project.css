@@ -1,0 +1,33 @@
+#projectsSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: 0 2rem 5rem 2rem;
+}
+
+#projects {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+#projects div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.5rem;
+  flex-direction: column;
+  /* border: 1px solid white; */
+  padding: 1rem;
+  background-color: var(--color2);
+}
+
+#projects div p {
+  font-size: 1rem;
+}
+
+#projects div p:first-of-type {
+  color: var(--color5);
+}

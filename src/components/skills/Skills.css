@@ -1,0 +1,24 @@
+#skillsSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0 2rem 5rem 2rem;
+}
+
+#skillBoxes {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin: 0 8rem;
+}
+
+.skill {
+  /* border: 1px solid white; */
+  padding: 1rem;
+  background-color: var(--color2);
+  color: var(--color5);
+}
